@@ -58,7 +58,7 @@ My research studies how information, investor behavior, and market structure sha
 
    *Selected Conferences:* AFA (2025), 8th Wolfe Research QES (2024)
 
-7. [**Instruction Tuning Chronologically Consistent Language Models**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5348747) (with [Linying Lv](https://www.linyinglv.com/), [Asaf Manela](https://asafmanela.github.io/), and [Jimmy Wu](https://jimmywu.io/)) <br>[Models](https://huggingface.co/manelalab)
+7. [**Chronologically Consistent Reasoning Models**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5348747) (with [Linying Lv](https://www.linyinglv.com/), [Asaf Manela](https://asafmanela.github.io/), and [Jimmy Wu](https://jimmywu.io/)) <br>[Models](https://huggingface.co/manelalab)
 7. [**ETFs, Anomalies, and Market Efficiency**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4056260) (with [Ilias Filippou](https://sites.google.com/view/iliasfilippou/home), [Sophia Zhengzi Li](https://sites.google.com/site/szlwebpage), and [Guofu Zhou](https://guofuzhou.github.io/))  
 
    *Selected Conferences:* WFA (2023), NFA(2023), AFS(2025), FutFin(2023)
