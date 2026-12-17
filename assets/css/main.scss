@@ -64,3 +64,5 @@ html[data-theme="dark"] { --global-link-color: #9bcbd9; --global-link-color-hove
 .page__content ol > li::marker { color: var(--global-link-color); font-weight: 600; }
 .page__content summary { cursor: pointer; color: var(--global-link-color); font-weight: 600; }
 html:not([data-theme="dark"]) .page__content h2 { border-bottom-color: #a8c4ca; }
+html[data-theme="dark"] .author__avatar img { padding: 0; border: 0; box-shadow: none; }
+html[data-theme="dark"] .masthead { border-bottom-color: rgba(255, 255, 255, 0.12); }
